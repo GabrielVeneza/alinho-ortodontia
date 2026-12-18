@@ -1,0 +1,9 @@
+node_modules
+dist
+.vercel
+*.local
+.impeccable/review
+.impeccable/mocks
+.impeccable/questions
+
+.vercel
